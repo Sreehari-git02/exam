@@ -1,0 +1,113 @@
+/* General Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+body { background-color: #f4f4f9; }
+
+/* Navbar */
+.navBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 15px 50px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navBrand { font-size: 1.5rem; font-weight: bold; color: #333; }
+.navBrand span { color: #e63946; }
+
+.searchBar input {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    outline: none;
+}
+
+.navIcons { display: flex; align-items: center; gap: 20px; }
+.cartIcon { position: relative; cursor: pointer; font-size: 1.2rem; }
+#cartCount {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: #e63946;
+    color: white;
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+.logoutBtn { text-decoration: none; color: #333; font-weight: 500; }
+.logoutBtn:hover { color: #e63946; }
+
+/* Hero Section */
+.heroSection {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://placehold.co/1200x400/222/fff?text=Banner+Image');
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.heroContent h1 { font-size: 3rem; margin-bottom: 10px; }
+.shopNowBtn {
+    padding: 10px 25px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 15px;
+}
+
+/* Main Container */
+.container { max-width: 1200px; margin: 30px auto; padding: 0 20px; }
+.sectionTitle { margin-bottom: 20px; color: #333; }
+
+/* Product Grid */
+.productGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* Product Card */
+.productCard {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.productCard:hover { transform: translateY(-5px); }
+
+.imageWrapper img { width: 100%; height: 200px; object-fit: cover; }
+
+.productInfo { padding: 20px; }
+.productName { font-size: 1.1rem; margin-bottom: 5px; }
+.productDesc { font-size: 0.9rem; color: #777; margin-bottom: 15px; height: 40px; overflow: hidden; }
+
+.priceRow { display: flex; justify-content: space-between; align-items: center; }
+.price { font-size: 1.2rem; font-weight: bold; color: #2a9d8f; }
+
+.addToCartBtn {
+    padding: 8px 15px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.addToCartBtn:hover { background: #e63946; }
+
+/* Footer */
+footer { text-align: center; padding: 20px; margin-top: 50px; background: #333; color: white; }

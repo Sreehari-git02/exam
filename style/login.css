@@ -1,0 +1,73 @@
+/* Modern Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.auth-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.brand-logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+.brand-logo span { color: #e63946; }
+
+h2 { margin-bottom: 5px; color: #333; }
+.subtitle { color: #666; font-size: 0.9rem; margin-bottom: 25px; }
+
+/* Form Elements */
+.input-group { text-align: left; margin-bottom: 15px; }
+.input-group label { display: block; margin-bottom: 5px; font-weight: 500; font-size: 0.9rem; }
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s;
+}
+.input-group input:focus { border-color: #e63946; }
+
+.auth-btn {
+    width: 100%;
+    padding: 12px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+.auth-btn:hover { background: #d62828; }
+
+/* Alerts */
+.alert { padding: 10px; border-radius: 5px; font-size: 0.9rem; margin-bottom: 15px; }
+.error { background: #ffe6e6; color: #d63031; border: 1px solid #fab1a0; }
+.success { background: #e6fffa; color: #00b894; border: 1px solid #55efc4; }
+
+/* Footer Links */
+.auth-footer { margin-top: 20px; font-size: 0.9rem; }
+.auth-footer a { color: #e63946; text-decoration: none; font-weight: 500; }
+.auth-footer a:hover { text-decoration: underline; }
